@@ -191,7 +191,7 @@ These repositories will soon showcase work across:
 - **Computer Vision Applications and Research**
 - **Audio Processing**
 ---
-![Profile Views(Obviously corrupted by me!)](https://komarev.com/ghpvc/?username=sayanpatraa)
+![Profile Views](https://komarev.com/ghpvc/?username=sayanpatraa)((Obviously corrupted by me!)
 
   
 Stay tuned — more projects and research updates are on the way!
