@@ -16,8 +16,7 @@
 
 ---
 ## About
-Trained in **Mathematics**, theoretical and applied experience in **Advanced Computer Vision**, **NLP**, **Time Series**, and **SNNs**. 
-I generally write code in Python and rarely in R. Although I have worked with C and Julia in the past, my current work does not require the use of these languages now.Used MacOS and Linux for most of my work,have experience in customised servers and like to work on optimization problems, signal processing, and non-differential games whenever I can sneak out some time from my traditional research. In my free time, I like to discuss business, trading related case studies, listen to violin, sitar, and sarod compositions, and read research papers related to current theoretical works (I am reading Ewin Tang's paper now). It is fascinating to me how we, humans, are trying to figure things out every day. I also like to study moduli spaces lectures by the genius Dr.Mirzakhani & understand low dimensional spaces from Dr.Miller.
+I was trained on a historic language called **Mathematics**, and I work on **Advanced Computer Vision**, **NLP**, **Time Series**(CT, DT), and **SNNs**. In my free time, I like to discuss business, trading related case studies, listen to violin, sitar, and sarod compositions, and sometimes just stare at the sky with no thoughts! I read theoretical works (I am reading Ewin Tang's paper now). It is fascinating to me how we, humans, are trying to figure things out every day and yet trying to kill every bit of ourselves. I also like to study moduli spaces lectures by the genius Dr.Mirzakhani & understand low dimensional spaces from Dr.Miller. And Yes, being a mathematician and a data scientist, AI's progress has fascinated and traumatizes me!
 
 **Things I find beautiful and might change about how you look at world (Only in my personal views):**
 - [Zeta Function](https://mathworld.wolfram.com/RiemannZetaFunction.html) ;[Understand it Graphically, and trust me it is beautiful!](https://www.geogebra.org/m/T47QECTP)
@@ -178,7 +177,7 @@ Below are the listed workframes that I have worked with (might not be updated fo
 **Fun fact** I learned when I was first starting out with confusion matrices: Python's `scikit-learn` and R's `caret` can report different sensitivity and specificity scores even when you're using the same labels and predictions.The key difference is that `scikit-learn` arranges the confusion matrix with actual labels as rows and predicted labels as columns, while `caret` does the reverse. More importantly, `caret` treats the first factor level as the positive class by default. So, with factor levels `0, 1`, it treats `0` as positive unless you explicitly set `positive = "1"`.If you're calculating sensitivity and specificity for class `1` in Python but relying on `caret`'s default in R, the two scores can appear swapped.I learned this when I was going through the documentation while working on my assignment as a beginner. We even had a debate with my friend's because we were getting different scores!
 so, Before comparing metrics across libraries, make sure you're using the same positive class and interpreting the confusion matrix consistently.
 ##  About This Portfolio  
-This portfolio highlights my technical skills, academic background, and research interest. 
+This portfolio is nothing but a showcase which I don't care about! I had to make it as my people said this is required. So, feel free to critize! I really don't care!
 #### Note:   Contact me if you are currently interested to work with Diffusion Model Enhancements , MDE, Sensorimotor Receptors .
   
 ### Portfolio Update Notice
@@ -193,7 +192,7 @@ These repositories will soon showcase work across:
 ---
 ![Profile Views](https://komarev.com/ghpvc/?username=sayanpatraa)(Obviously corrupted by me;)!
 
-                                                                                > _"Let's question traditional ways together!"_
+> _"Let's question traditional ways together!"_
 
 <div align="right">
 
