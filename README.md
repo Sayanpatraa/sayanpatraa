@@ -192,7 +192,7 @@ These repositories will soon showcase work across:
 ---
 ![Profile Views](https://komarev.com/ghpvc/?username=sayanpatraa)(Obviously corrupted by me;)!
 
-> _"I ask dumb and stupid questions !"_
+> _"I ask dumb and stupid questions, I get frustrated to be stationary !"_
 
 <div align="right">
 
